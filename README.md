@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0202-happy-number](https://github.com/shikharbansal65/LeetCode/tree/master/0202-happy-number) |
 | [2544-alternating-digit-sum](https://github.com/shikharbansal65/LeetCode/tree/master/2544-alternating-digit-sum) |
+| [3360-stone-removal-game](https://github.com/shikharbansal65/LeetCode/tree/master/3360-stone-removal-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -39,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0058-length-of-last-word](https://github.com/shikharbansal65/LeetCode/tree/master/0058-length-of-last-word) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shikharbansal65/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+## Simulation
+|  |
+| ------- |
+| [3360-stone-removal-game](https://github.com/shikharbansal65/LeetCode/tree/master/3360-stone-removal-game) |
 <!---LeetCode Topics End-->
