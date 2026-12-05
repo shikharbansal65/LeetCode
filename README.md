@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/shikharbansal65/LeetCode/tree/master/0202-happy-number) |
+| [2544-alternating-digit-sum](https://github.com/shikharbansal65/LeetCode/tree/master/2544-alternating-digit-sum) |
 ## Two Pointers
 |  |
 | ------- |
