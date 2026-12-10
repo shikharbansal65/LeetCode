@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/shikharbansal65/LeetCode/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/shikharbansal65/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/shikharbansal65/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/shikharbansal65/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/shikharbansal65/LeetCode/tree/master/0258-add-digits) |
+| [2295-replace-elements-in-an-array](https://github.com/shikharbansal65/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/shikharbansal65/LeetCode/tree/master/3360-stone-removal-game) |
 ## Number Theory
 |  |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/shikharbansal65/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/shikharbansal65/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/shikharbansal65/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
 |  |
 | ------- |
