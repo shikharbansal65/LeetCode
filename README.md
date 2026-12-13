@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/shikharbansal65/LeetCode/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/shikharbansal65/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/shikharbansal65/LeetCode/tree/master/0258-add-digits) |
 | [2544-alternating-digit-sum](https://github.com/shikharbansal65/LeetCode/tree/master/2544-alternating-digit-sum) |
 | [3360-stone-removal-game](https://github.com/shikharbansal65/LeetCode/tree/master/3360-stone-removal-game) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/shikharbansal65/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/shikharbansal65/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
+| [0231-power-of-two](https://github.com/shikharbansal65/LeetCode/tree/master/0231-power-of-two) |
 ## String
 |  |
 | ------- |
@@ -69,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/shikharbansal65/LeetCode/tree/master/0219-contains-duplicate-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/shikharbansal65/LeetCode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
