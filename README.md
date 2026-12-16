@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/shikharbansal65/LeetCode/tree/master/0067-add-binary) |
 | [0202-happy-number](https://github.com/shikharbansal65/LeetCode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/shikharbansal65/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/shikharbansal65/LeetCode/tree/master/0258-add-digits) |
@@ -48,10 +49,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/shikharbansal65/LeetCode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/shikharbansal65/LeetCode/tree/master/0067-add-binary) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shikharbansal65/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/shikharbansal65/LeetCode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/shikharbansal65/LeetCode/tree/master/0258-add-digits) |
 | [2295-replace-elements-in-an-array](https://github.com/shikharbansal65/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/shikharbansal65/LeetCode/tree/master/3360-stone-removal-game) |
@@ -78,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/shikharbansal65/LeetCode/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/shikharbansal65/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/shikharbansal65/LeetCode/tree/master/0268-missing-number) |
 ## Binary Search
