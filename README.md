@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/shikharbansal65/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/shikharbansal65/LeetCode/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/shikharbansal65/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [1480-running-sum-of-1d-array](https://github.com/shikharbansal65/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [2295-replace-elements-in-an-array](https://github.com/shikharbansal65/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
 |  |
@@ -88,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/shikharbansal65/LeetCode/tree/master/0268-missing-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/shikharbansal65/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
