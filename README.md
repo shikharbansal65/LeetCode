@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/shikharbansal65/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/shikharbansal65/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/shikharbansal65/LeetCode/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/shikharbansal65/LeetCode/tree/master/0326-power-of-three) |
 | [2544-alternating-digit-sum](https://github.com/shikharbansal65/LeetCode/tree/master/2544-alternating-digit-sum) |
 | [3360-stone-removal-game](https://github.com/shikharbansal65/LeetCode/tree/master/3360-stone-removal-game) |
 ## Two Pointers
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/shikharbansal65/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/shikharbansal65/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0231-power-of-two](https://github.com/shikharbansal65/LeetCode/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/shikharbansal65/LeetCode/tree/master/0326-power-of-three) |
 ## String
 |  |
 | ------- |
