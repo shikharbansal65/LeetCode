@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/shikharbansal65/LeetCode/tree/master/0326-power-of-three) |
 | [2544-alternating-digit-sum](https://github.com/shikharbansal65/LeetCode/tree/master/2544-alternating-digit-sum) |
 | [3360-stone-removal-game](https://github.com/shikharbansal65/LeetCode/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/shikharbansal65/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/shikharbansal65/LeetCode/tree/master/0067-add-binary) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shikharbansal65/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shikharbansal65/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/shikharbansal65/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/shikharbansal65/LeetCode/tree/master/0258-add-digits) |
 | [2295-replace-elements-in-an-array](https://github.com/shikharbansal65/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/shikharbansal65/LeetCode/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/shikharbansal65/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
